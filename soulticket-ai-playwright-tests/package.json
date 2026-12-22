@@ -1,0 +1,32 @@
+{
+  "name": "soulticket-ai-playwright-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Risk-based Playwright + TypeScript QA suite for the ticket shop",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @p0",
+    "test:ui": "playwright test --project=ui",
+    "test:mobile": "playwright test --project=mobile",
+    "test:http": "playwright test --project=http",
+    "test:headed": "playwright test --project=ui --headed",
+    "test:debug": "playwright test --project=ui --debug",
+    "test:ui-mode": "playwright test --ui",
+    "trace": "tsx scripts/traceability.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report reports/html",
+    "codegen": "playwright codegen /url/",
+    "install:browsers": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "eslint": "^9.14.0",
+    "eslint-plugin-playwright": "^2.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.15.0"
+  }
+}
