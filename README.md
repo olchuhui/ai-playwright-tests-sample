@@ -52,6 +52,10 @@ reporters/         Markdown summary reporter
 scripts/           traceability gate
 ```
 
+## Test Results
+<img width="1041" height="862" alt="image" src="https://github.com/user-attachments/assets/bcae8aa0-4eeb-4c25-b221-aa01a121b97a" />
+
+
 ## Important notes
 
 - **First run needs calibration.** Selectors were derived from the shop's public page text and URL structure
